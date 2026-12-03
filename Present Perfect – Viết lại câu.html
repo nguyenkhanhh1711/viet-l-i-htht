@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Present Perfect – Viết lại câu</title>
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#a8d3ee;--cream:#fdf3e4;--red:#e4452a;--teal:#1f4e5a;--ink:#2a3a40;--soft:#6b7d84;--yl:#ffc83d;--line:rgba(31,78,90,.22);--ok:#2f9a5a;--no:#d6322d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#142c40;--cream:#222f38;--red:#ff7a5c;--teal:#8fd0e0;--ink:#f3e9d8;--soft:#aebdc4;--line:rgba(143,208,224,.28)}}
+:root[data-theme="dark"]{--sky:#142c40;--cream:#222f38;--red:#ff7a5c;--teal:#8fd0e0;--ink:#f3e9d8;--soft:#aebdc4;--line:rgba(143,208,224,.28)}
+*{box-sizing:border-box}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--sky);color:var(--ink);font-family:'Nunito',system-ui,sans-serif;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.pe{position:absolute;border-radius:60% 40% 55% 45%;background:radial-gradient(circle at 40% 40%,#ff9a3c,#e8402a 70%);filter:blur(3px);opacity:.8;animation:fl 9s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-16px) rotate(6deg)}}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;background:linear-gradient(90deg,var(--red),var(--yl));z-index:30}
+#dots{position:fixed;right:6px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:9px}
+#dots button{width:10px;height:10px;border-radius:50%;border:2px solid var(--red);background:var(--cream);padding:0;cursor:pointer;transition:.3s}#dots button.on{background:var(--red);transform:scale(1.5)}
+.sec{position:relative;z-index:1;min-height:100vh;scroll-snap-align:start;max-width:860px;margin:0 auto;padding:22px 24px 22px 14px;display:flex;flex-direction:column;justify-content:center}
+.stamp{position:relative;background:var(--cream);padding:34px 20px;border-radius:4px;box-shadow:0 18px 40px rgba(20,60,90,.25)}
+.stamp:after{content:'';position:absolute;inset:-8px;pointer-events:none;z-index:2;background:radial-gradient(circle,var(--sky) 5px,transparent 5.5px) 0 0/16px 16px repeat-x,radial-gradient(circle,var(--sky) 5px,transparent 5.5px) 0 100%/16px 16px repeat-x,radial-gradient(circle,var(--sky) 5px,transparent 5.5px) 0 0/16px 16px repeat-y,radial-gradient(circle,var(--sky) 5px,transparent 5.5px) 100% 0/16px 16px repeat-y}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.eb{font:700 clamp(13px,3.4vw,18px) 'Cormorant Garamond',serif;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);text-align:center}
+h2.t{font:400 clamp(30px,8vw,54px)/1.05 'Chonburi',serif;color:var(--red);text-align:center;margin:.1em 0 .3em}
+.hero h1{font:400 clamp(48px,14vw,104px)/.95 'Chonburi',serif;color:var(--red);text-align:center;margin:6px 0;letter-spacing:-.01em}
+.hero p.sb{text-align:center;color:var(--teal);font-weight:700;margin:6px 0}
+.fl{display:block;width:min(300px,70%);margin:6px auto;animation:sw 7s ease-in-out infinite;transform-origin:50% 100%}@keyframes sw{50%{transform:rotate(2deg)}}
+.sq{position:absolute;pointer-events:none}.sq path{fill:none;stroke:var(--red);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s ease .3s}.rv.in .sq path{stroke-dashoffset:0}
+.cap{font-size:13px;color:var(--teal);font-weight:600;max-width:200px;line-height:1.4}
+.pill{display:block;margin:14px auto 0;padding:12px 28px;border-radius:99px;border:2px solid var(--red);background:var(--red);color:#fff;font:700 14px 'Nunito';letter-spacing:.06em;cursor:pointer;transition:.3s}.pill:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(228,69,42,.35)}
+:root[data-theme="dark"] .pill{color:#1a1a1a}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill{color:#1a1a1a}}
+.box{border:1.5px solid var(--line);border-radius:18px;padding:16px;margin:14px 0;line-height:1.7;font-size:15px;background:rgba(255,255,255,.35)}
+:root[data-theme="dark"] .box{background:rgba(255,255,255,.04)}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .box{background:rgba(255,255,255,.04)}}
+.box h3{margin:0 0 6px;font:400 22px 'Chonburi',serif;color:var(--teal)}
+.fm{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}
+.ch{padding:5px 12px;border-radius:99px;background:var(--cream);border:1.5px solid var(--line);font-weight:700;font-size:13px}.ch.k{background:var(--red);color:#fff;border-color:transparent}.ch.s{background:var(--teal);color:var(--cream);border-color:transparent}.ar{color:var(--red);font-weight:800;font-size:18px}
+:root[data-theme="dark"] .ch.k{color:#1a1a1a}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ch.k{color:#1a1a1a}}
+.lb{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--soft);margin-top:8px}
+.why{border-left:5px solid var(--yl);background:rgba(255,200,61,.18);border-radius:0 12px 12px 0;padding:9px 13px;margin-top:8px;font-size:14px}
+.tl{width:100%;max-width:380px;display:block;margin:6px auto}.tl .ln{stroke:var(--ink);stroke-width:2}.tl .fl2{fill:var(--ink)}.tl .now{fill:var(--red);animation:pu 1.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pu{50%{transform:scale(1.35)}}.tl .st{fill:var(--teal)}.tl .br{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linecap:round}.tl .no{stroke:var(--red);stroke-width:4;stroke-dasharray:1 8;stroke-linecap:round}.tl .x{stroke:var(--red);stroke-width:2.5;stroke-linecap:round}.tl text{font:700 11px 'Nunito';fill:var(--ink)}.tl .rt{fill:var(--red)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.tb{width:100%;border-collapse:collapse;font-size:14px}.tb th{background:var(--teal);color:var(--cream);padding:9px;text-align:left}.tb td{padding:9px 8px;border-bottom:1px dashed var(--line);vertical-align:top;line-height:1.55}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.sw div{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px;border-radius:16px;border:1.5px dashed var(--red);font-weight:800}.sw b{font:400 20px 'Chonburi';color:var(--red)}
+.nt{border-left:5px solid var(--red);padding:8px 12px;margin:8px 0;background:rgba(228,69,42,.08);border-radius:0 12px 12px 0;font-size:14.5px}
+.prog{height:7px;border-radius:9px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--yl));transition:.5s}
+.meta{display:flex;justify-content:space-between;color:var(--soft);font-weight:700;font-size:13px;margin:8px 0}
+.tag{display:inline-block;padding:4px 14px;border-radius:99px;background:var(--teal);color:var(--cream);font-weight:800;font-size:12.5px}
+.qq{font:700 clamp(18px,4.6vw,22px)/1.55 'Nunito';margin:10px 0}.qq b{color:var(--red)}
+.inp{width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--cream);color:var(--ink);font:600 16px 'Nunito'}.inp:focus{outline:none;border-color:var(--red)}
+.ok{border-color:var(--ok)!important;background:rgba(47,154,90,.2)!important;animation:pop .4s}.no2{border-color:var(--no)!important;background:rgba(214,50,45,.15)!important;animation:shk .4s}
+@keyframes pop{50%{transform:scale(1.02)}}@keyframes shk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.exp{margin-top:12px;padding:12px 14px;border-radius:14px;background:rgba(47,154,90,.14);animation:up .4s;line-height:1.7;font-size:14.5px}.exp.r{background:rgba(214,50,45,.1)}
+.btn{font:700 14px 'Nunito';border:2px solid var(--teal);background:transparent;color:var(--ink);padding:9px 20px;border-radius:99px;cursor:pointer;margin:10px 6px 0 0;transition:.25s}.btn:hover{transform:translateY(-2px)}.btn.pri{background:var(--red);border-color:var(--red);color:#fff}
+:root[data-theme="dark"] .btn.pri{color:#1a1a1a}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.pri{color:#1a1a1a}}
+.row{display:flex;flex-wrap:wrap}
+.done{text-align:center;padding:16px}.done .sc{font:400 60px 'Chonburi';color:var(--red)}
+.end{text-align:center;margin-top:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="gg" cx=".5" cy=".75" r=".85"><stop offset="0" stop-color="#ffd23f"/><stop offset=".45" stop-color="#ff9a3c"/><stop offset="1" stop-color="#e8402a"/></radialGradient>
+<symbol id="gl" viewBox="-64 -64 128 128"><g fill="url(#gg)" stroke="#ffd23f" stroke-width="1.5"><path id="pp" d="M0 0 C-34 -20 -38 -56 0 -62 C38 -56 34 -20 0 0Z"/><path d="M0 0 C-34 -20 -38 -56 0 -62 C38 -56 34 -20 0 0Z" transform="rotate(72)"/><path d="M0 0 C-34 -20 -38 -56 0 -62 C38 -56 34 -20 0 0Z" transform="rotate(144)"/><path d="M0 0 C-34 -20 -38 -56 0 -62 C38 -56 34 -20 0 0Z" transform="rotate(216)"/><path d="M0 0 C-34 -20 -38 -56 0 -62 C38 -56 34 -20 0 0Z" transform="rotate(288)"/></g><g stroke="#f7e7c4" stroke-width="1.6" fill="#ffe08a"><path d="M0 0 L-12 -24"/><path d="M0 0 L2 -28"/><path d="M0 0 L14 -22"/><circle cx="-12" cy="-24" r="2.6"/><circle cx="2" cy="-28" r="2.6"/><circle cx="14" cy="-22" r="2.6"/></g></symbol></defs></svg>
+<div class="bg" id="bg"></div><div id="bar"></div><nav id="dots"></nav>
+
+<section class="sec hero" id="s0"><div class="stamp"><div class="rv">
+<div class="eb">Chuyên đề viết lại câu</div><h1>Present<br>Perfect</h1><p class="sb">Thì Hiện tại hoàn thành · 5 dạng kinh điển · 35 câu bài tập</p>
+<div style="position:relative"><svg class="fl" viewBox="0 0 300 330"><path d="M150 140 C146 220 140 290 130 330" stroke="#3f7d35" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M142 270 C100 240 70 220 50 180 C100 190 134 220 142 270Z" fill="#4f8d3f"/><path d="M148 250 C190 220 220 200 246 160 C190 170 156 200 148 250Z" fill="#4f8d3f" opacity=".9"/><use href="#gl" x="42" y="14" width="140" height="140"/><use href="#gl" x="120" y="64" width="150" height="150" transform="rotate(8 195 139)"/></svg>
+<svg class="sq" style="right:0;top:6%;width:90px" viewBox="0 0 90 120"><path pathLength="1" d="M70 6 C84 40 70 70 34 92 M34 92 l16 -3 M34 92 l4 -16"/></svg>
+<svg class="sq" style="left:0;bottom:8%;width:80px" viewBox="0 0 80 60"><path pathLength="1" d="M4 40 C14 10 20 50 28 20 C36 -4 42 52 52 22 C58 4 66 40 76 14"/></svg></div>
+<div class="cap" style="margin:0 auto 0 0">Thì quen thuộc nhất<br>để học viết lại câu.</div>
+<button class="pill" onclick="jump(1)">BẮT ĐẦU HỌC ↓</button></div></div></section>
+
+<section class="sec" id="s1"><div class="stamp"><div class="rv">
+<div class="eb">Phần 1 · Tổng quan &amp; bản chất logic</div><h2 class="t">Present Perfect<br>là gì?</h2>
+<div class="box">Thì <b>Hiện tại hoàn thành</b> diễn tả hành động đã xảy ra trong quá khứ nhưng <b>vẫn kéo dài đến hiện tại</b>, hoặc kết quả của nó vẫn còn liên quan/ảnh hưởng đến hiện tại.<div class="lb">Công thức tổng quát</div><div class="fm"><span class="ch s">S</span><span class="ar">+</span><span class="ch k">have / has</span><span class="ar">+</span><span class="ch">V3 / ed</span><span class="ar">+</span><span class="ch">…</span></div></div>
+<div class="two"><div class="box"><h3>FOR + khoảng thời gian</h3>Dùng cho <b>khoảng thời gian</b>: for 5 years, for 2 months.<div id="tl1"></div></div><div class="box"><h3>SINCE + mốc thời gian</h3>Dùng cho <b>mốc thời gian</b> / mệnh đề QKĐ: since 2010, since I was young.<div id="tl2"></div></div></div>
+<div class="two"><div class="box" style="text-align:center"><b>I / You / We / They</b> / danh từ số nhiều<div class="fm" style="justify-content:center"><span class="ch k">have</span></div></div><div class="box" style="text-align:center"><b>He / She / It</b> / danh từ số ít<div class="fm" style="justify-content:center"><span class="ch k">has</span></div></div></div></div></div></section>
+
+<section class="sec" id="s2"><div class="stamp"><div class="rv"><div class="eb">Phần 2 · 5 dạng viết lại câu &amp; tại sao viết như vậy</div><h2 class="t">Dạng <span style="color:var(--teal)">1 – 2</span></h2><div id="d12"></div></div></div></section>
+<section class="sec" id="s3"><div class="stamp"><div class="rv"><div class="eb">Phần 2 · 5 dạng viết lại câu &amp; tại sao viết như vậy</div><h2 class="t">Dạng <span style="color:var(--teal)">3 – 5</span></h2><div id="d35"></div></div></div></section>
+
+<section class="sec" id="s4"><div class="stamp"><div class="rv"><div class="eb">Phần 3 · Bảng nguyên tắc chuyển đổi nhanh</div><h2 class="t">Mẹo ghi nhớ</h2>
+<div class="sw"><div><b>AGO</b><span class="ar">➔</span><b>FOR</b><small style="width:100%;font-weight:600;color:var(--soft)">3 years ago → for 3 years</small></div><div><b>IN / WHEN</b><span class="ar">➔</span><b>SINCE</b><small style="width:100%;font-weight:600;color:var(--soft)">in 2015 → since 2015</small></div><div><b>LAST</b><span class="ar">➔</span><b>HAVEN’T</b><small style="width:100%;font-weight:600;color:var(--soft)">phải có phủ định NOT</small></div><div><b>FIRST TIME</b><span class="ar">➔</span><b>NEVER…BEFORE</b><small style="width:100%;font-weight:600;color:var(--soft)">lần đầu = chưa từng trước đây</small></div></div>
+<div class="box" style="padding:0;overflow-x:auto"><table class="tb"><tr><th>Quá khứ đơn</th><th>Hiện tại hoàn thành</th></tr>
+<tr><td>S + started / began + V-ing + [X ago]</td><td>S + have/has + V3 + <b>for</b> [X]</td></tr>
+<tr><td>S + started / began + V-ing + in [Year]</td><td>S + have/has + V3 + <b>since</b> [Year]</td></tr>
+<tr><td>The last time + S + V2 + was + [X ago]</td><td>S + have/has <b>NOT</b> + V3 + for [X]</td></tr>
+<tr><td>S + last + V2 + when / in [Time]</td><td>S + have/has <b>NOT</b> + V3 + since [Time]</td></tr>
+<tr><td>S + V2 + [X ago] (chưa bao giờ làm trước đó)</td><td>This is the first time + S + have/has + V3</td></tr>
+<tr><td>When did + S + start / begin + V-ing?</td><td>How long have/has + S + V3?</td></tr></table></div>
+<div class="lb">Lưu ý quan trọng khi viết lại câu</div>
+<div class="nt">Bỏ các từ như <b>started, began, last, ago, first time</b> khi chuyển sang Hiện tại hoàn thành.</div><div class="nt">Đổi <b>in + mốc năm</b> (in 2015) thành <b>since 2015</b>. Đổi <b>[thời gian] + ago</b> (3 years ago) thành <b>for 3 years</b>.</div><div class="nt">Chia đúng <b>have</b> (I/You/We/They/danh từ số nhiều) và <b>has</b> (He/She/It/danh từ số ít).</div></div></div></section>
+
+<section class="sec" id="s5"><div class="stamp"><div class="rv"><div class="eb">Phần 4 · 35 câu bài tập viết lại câu</div><h2 class="t">Luyện tập <span style="color:var(--teal)">35 câu</span></h2><p class="end" style="margin:0 0 8px">Viết lại cả câu sao cho nghĩa không đổi. Hoa/thường, dấu câu và dạng rút gọn (haven’t = have not) đều được chấp nhận.</p><div id="q"></div>
+<p class="end">✿ Hoàn thành! Chúc bạn một mùa xuân ngữ pháp thật đẹp ✿<br><button class="btn pri" onclick="jump(0)">↑ Về đầu trang</button></p></div></div></section>
+
+<script>
+/* minh họa dòng thời gian */
+const T0='<svg class="tl" viewBox="0 0 340 100"><line class="ln" x1="14" y1="62" x2="316" y2="62"/><path class="fl2" d="M322 62 l-9 -5 v10z"/><circle class="now" cx="296" cy="62" r="7"/><text x="296" y="88" text-anchor="middle" class="rt">NOW</text><text x="22" y="88">quá khứ</text>';
+const TL={
+for:T0+'<path class="br" d="M70 48 V38 H296 V48"/><text x="183" y="30" text-anchor="middle" class="rt">for + khoảng thời gian</text><circle class="st" cx="70" cy="62" r="6"/><text x="70" y="88" text-anchor="middle">started (X ago)</text></svg>',
+since:T0+'<path class="br" d="M88 50 C140 14 240 14 288 52"/><text x="188" y="14" text-anchor="middle" class="rt">since + mốc thời gian</text><circle class="st" cx="88" cy="62" r="6"/><text x="88" y="88" text-anchor="middle">started (in / when…)</text></svg>',
+last:T0+'<path class="x" d="M74 55 l12 14 M86 55 l-12 14"/><text x="80" y="88" text-anchor="middle">lần cuối</text><line class="no" x1="96" y1="62" x2="284" y2="62"/><path class="br" d="M96 46 V38 H290 V46"/><text x="193" y="30" text-anchor="middle" class="rt">haven’t / hasn’t + V3 + for / since</text></svg>',
+first:T0+'<path class="x" d="M40 56 l10 12 M50 56 l-10 12 M90 56 l10 12 M100 56 l-10 12 M140 56 l10 12 M150 56 l-10 12 M190 56 l10 12 M200 56 l-10 12"/><path class="br" d="M34 46 V38 H214 V46"/><text x="124" y="30" text-anchor="middle" class="rt">never … before</text><text x="296" y="40" text-anchor="middle" class="rt">★ first time</text></svg>',
+ques:T0+'<circle class="st" cx="80" cy="62" r="6"/><text x="80" y="88" text-anchor="middle">When did … start?</text><path class="br" d="M80 48 V38 H290 V48"/><text x="185" y="30" text-anchor="middle" class="rt">How long have/has … ?</text></svg>'};
+$=s=>document.querySelector(s);
+$('#tl1').innerHTML=TL.for;$('#tl2').innerHTML=TL.since;
+
+/* 5 dạng */
+const chip=t=>{let c='ch',x=t;if(t[0]=='*'){c+=' k';x=t.replace(/\*/g,'')}else if(t=='S')c+=' s';return`<span class="${c}">${x}</span>`};
+const fm=s=>`<div class="fm">${s.split('·').map(chip).join('')}</div>`;
+const DG=[
+['Dạng 1','Quá khứ đơn (bắt đầu làm) → Hiện tại hoàn thành (đã làm được bao lâu)','S·*started / began*·V-ing / to-V·(in / ago / when…)','S·have/has·V3/ed·*for / since*·…','for','Nếu bạn “bắt đầu” làm việc gì cách đây 3 năm (QKĐ), nghĩa là tính tới hiện tại bạn “đã và đang làm” việc đó được 3 năm rồi (HTHT).'],
+['Dạng 2','“Lần cuối cùng làm…” → “Chưa làm… từ bao lâu”','The last time·S·V2/ed·was·(time ago / in time)','S·*last*·V2/ed·(time ago / in time)','last','Nếu lần cuối bạn ăn phở là 2 tháng trước, nghĩa là bạn “đã không ăn phở trong 2 tháng nay”. Việc không ăn kéo dài liên tục từ mốc đó đến tận bây giờ.','S·have/has·*NOT*·V3/ed·*for / since*·…'],
+['Dạng 3','“Đây là lần đầu tiên…” → “Chưa bao giờ… trước đây”','This is the first time·S·have/has·V3/ed','S·have/has·*never*·V3/ed·*before*','first','Trải nghiệm lần đầu làm một việc nghĩa là trong toàn bộ quá khứ trước thời điểm này bạn “chưa từng” làm việc đó (Never… before).'],
+['Dạng 4','“Đã bao lâu kể từ khi…” → “Đã không làm… được bao lâu”','It is / has been·[khoảng thời gian]·since·S·(last)·V2/ed','S·have/has·*NOT*·V3/ed·*for*·[khoảng thời gian]','last','Khoảng thời gian tính từ mốc hành động cuối cùng xảy ra chính là độ dài thời gian mà hành động đó bị gián đoạn (không diễn ra).'],
+['Dạng 5','“Khi nào…?” → “Đã bao lâu…?”','When·did·S·start/begin·V-ing / to-V?','How long·have/has·S·V3/ed?','ques','Hỏi “hành động bắt đầu lúc nào?” (mốc thời gian quá khứ) tương đương về ý nghĩa với hỏi “hành động đã kéo dài được bao lâu?” (tổng thời lượng đến hiện tại).']];
+const dcard=d=>`<div class="box"><h3>${d[0]}</h3><b>${d[1]}</b><div class="lb">Gốc (Quá khứ đơn)</div>${fm(d[2])}${d[6]?'':''}${d[0]=='Dạng 2'?`<div class="fm" style="color:var(--soft)">hoặc</div>${fm(d[3])}`:''}<div class="lb">Chuyển (Hiện tại hoàn thành)</div>${fm(d[0]=='Dạng 2'?d[6]:d[3])}${TL[d[4]]}<div class="why"><b>Tại sao viết như vậy?</b> ${d[5]}</div></div>`;
+$('#d12').innerHTML=dcard(DG[0])+dcard(DG[1]);$('#d35').innerHTML=dcard(DG[2])+dcard(DG[3])+dcard(DG[4]);
+
+/* bài tập */
+const CT={A:['Dạng 1 · started → HTHT (for / since)','for'],B:['Dạng 2 · last time → haven’t … for / since','last'],C:['Dạng 3 · first time → never … before','first'],D:['Dạng 4 · It is … since → haven’t … for','last'],E:['Dạng 5 · When did → How long have','ques'],R:['Đảo chiều · HTHT → Quá khứ đơn','since'],S:['So sánh nhất · never … before → the most … ever','first']};
+const X=['A|I started learning English 5 years ago.|I have learned English for 5 years.//I have learnt English for 5 years.//I have been learning English for 5 years.|Bắt đầu học từ 5 năm trước (QKĐ) → đã học được khoảng thời gian 5 năm (HTHT). Bỏ “started” và đổi “5 years ago” thành “for 5 years”.',
+'A|She began working as a teacher in 2018.|She has worked as a teacher since 2018.//She has been working as a teacher since 2018.|Bắt đầu làm từ năm 2018 → đã làm việc kể từ năm 2018 đến nay. Đổi “in 2018” thành “since 2018”, bỏ “began”.',
+'B|The last time I saw him was last month.|I haven’t seen him since last month.|Lần cuối thấy là tháng trước → đã không gặp anh ấy từ mốc tháng trước. Chuyển sang thể phủ định của HTHT.',
+'B|He last visited his hometown 3 years ago.|He hasn’t visited his hometown for 3 years.|Lần cuối về thăm là 3 năm trước → đã không về thăm trong 3 năm. Bỏ “last”, dùng haven’t/hasn’t + V3 và “for”.',
+'C|This is the first time I have eaten Japanese sushi.|I have never eaten Japanese sushi before.|Đây là lần đầu tiên làm việc gì → trước đây chưa từng (never … before) làm việc đó.',
+'D|It is two years since we last met each other.|We haven’t met each other for two years.|Đã 2 năm kể từ lần cuối gặp nhau → chúng tôi đã không gặp nhau được khoảng thời gian 2 năm.',
+'E|When did you start playing football?|How long have you played football?//How long have you been playing football?|Hỏi “Bắt đầu đá bóng khi nào?” (QKĐ) → hỏi “Đã đá bóng được bao lâu?” (HTHT với How long).',
+'A|They started living in Hanoi in 2010.|They have lived in Hanoi since 2010.//They have been living in Hanoi since 2010.|Chuyển mốc “in 2010” với động từ “started” sang mốc “since 2010” ở thì HTHT.',
+'B|My father gave up smoking 6 months ago.|My father hasn’t smoked for 6 months.|“Từ bỏ hút thuốc 6 tháng trước” tương đương “đã không hút thuốc trong 6 tháng nay”.',
+'R|I haven’t driven a car for years.|The last time I drove a car was years ago.|Viết ngược từ HTHT phủ định sang dạng “The last time … was … ago”. Động từ “driven” chuyển về V2 “drove”.',
+'R|She hasn’t written to me since last Christmas.|She last wrote to me at last Christmas.//She last wrote to me last Christmas.|“Không viết thư từ Giáng sinh trước” → “Lần cuối cô ấy viết thư là vào Giáng sinh trước”. Dùng “last + V2 (wrote)”.',
+'R|How long have you owned this computer?|When did you buy this computer?//When did you get this computer?|Hỏi “Đã sở hữu máy tính bao lâu?” (HTHT) → hỏi “Đã mua máy tính khi nào?” (QKĐ với When did).',
+'S|I have never read such an interesting book before.|This is the most interesting book I have ever read.|“Chưa từng đọc cuốn sách nào hay như thế này” → “Đây là cuốn sách hay nhất tôi từng đọc” (so sánh nhất + HTHT).',
+'A|Tom bought this motorbike 2 weeks ago.|Tom has had this motorbike for 2 weeks.//Tom has owned this motorbike for 2 weeks.|Mua xe 2 tuần trước → đã sở hữu chiếc xe được 2 tuần. Động từ “buy” chuyển thành “have/own” ở HTHT.',
+'D|It has been ages since I last ate seafood.|I haven’t eaten seafood for ages.|Cấu trúc “It has been [bao lâu] since…” đổi về “S + haven’t/hasn’t + V3 + for…”.',
+'A|Mary began studying French when she was 10.|Mary has studied French since she was 10.//Mary has been studying French since she was 10.|Bắt đầu học khi 10 tuổi → đã học tiếng Pháp kể từ khi 10 tuổi. Mệnh đề “when she was 10” chuyển thành “since she was 10”.',
+'B|We last went to the cinema three months ago.|We haven’t gone to the cinema for three months.|Lần cuối đi xem phim 3 tháng trước → đã không đi xem phim trong 3 tháng nay.',
+'C|This is the first time he has driven an electric car.|He has never driven an electric car before.|Lần đầu tiên lái xe điện → anh ấy chưa bao giờ lái xe điện trước đây.',
+'E|When did they start building this bridge?|How long have they built this bridge?//How long have they been building this bridge?|Chuyển từ câu hỏi mốc bắt đầu “When did … start …?” sang câu hỏi thời lượng “How long have …?”.',
+'R|I haven’t seen my childhood friend for ten years.|It is ten years since I last saw my childhood friend.|Đã không gặp trong 10 năm → đã 10 năm trôi qua kể từ lần cuối gặp người bạn thơ ấu.',
+'A|Linda started working for this company in June.|Linda has worked for this company since June.//Linda has been working for this company since June.|Bắt đầu làm vào tháng 6 → đã làm việc cho công ty này từ tháng 6 đến giờ.',
+'S|I have never met such a generous person before.|This is the most generous person I have ever met.|Chưa từng gặp ai hào phóng như vậy → đây là người hào phóng nhất tôi từng gặp.',
+'B|The last time it rained here was a month ago.|It hasn’t rained here for a month.|Lần cuối trời mưa là 1 tháng trước → trời đã không mưa ở đây trong khoảng thời gian 1 tháng.',
+'R|He hasn’t played computer games since last Sunday.|He last played computer games on last Sunday.//He last played computer games last Sunday.|Không chơi game từ Chủ nhật tuần trước → lần cuối anh ấy chơi game là vào Chủ nhật tuần trước.',
+'E|When did she learn how to swim?|How long has she learned how to swim?|Chuyển từ “When did + S + V?” sang “How long + have/has + S + V3?”.',
+'R|They have lived in this city for 20 years.|They started living in this city 20 years ago.|Đã sống được 20 năm (HTHT) → bắt đầu sống cách đây 20 năm (QKĐ). Chuyển “for 20 years” sang “20 years ago”.',
+'B|I last spoke to the manager two days ago.|I haven’t spoken to the manager for two days.|Nói chuyện với quản lý lần cuối 2 ngày trước → đã không nói chuyện với quản lý trong 2 ngày nay.',
+'C|This is the first time they have visited Paris.|They have never visited Paris before.|Cấu trúc “This is the first time…” đổi thành “S + have/has + never + V3 + before”.',
+'R|It has been 5 years since my brother graduated from university.|My brother graduated from university 5 years ago.|Đã 5 năm từ khi tốt nghiệp → anh tôi đã tốt nghiệp đại học cách đây 5 năm (viết lại dạng QKĐ đơn giản).',
+'R|How long have you known each other?|When did you first know each other?//When did you first meet each other?|Biến đổi từ câu hỏi thời lượng quen biết (HTHT) sang mốc thời gian lần đầu gặp mặt (QKĐ với “first”).',
+'A|She started listening to classical music when she was a child.|She has listened to classical music since she was a child.//She has been listening to classical music since she was a child.|Bắt đầu nghe từ khi còn nhỏ → đã nghe nhạc cổ điển liên tục từ mốc khi còn nhỏ đến nay.',
+'R|I haven’t traveled abroad for three years.|The last time I traveled abroad was three years ago.|Không đi nước ngoài 3 năm nay → lần cuối cùng đi nước ngoài là 3 năm trước.',
+'S|We have never seen such a beautiful sunset before.|This is the most beautiful sunset we have ever seen.|Chưa bao giờ thấy hoàng hôn đẹp thế này → đây là hoàng hôn đẹp nhất mà chúng tôi từng thấy.',
+'A|He began collecting stamps in 2015.|He has collected stamps since 2015.//He has been collecting stamps since 2015.|Bắt đầu sưu tầm tem từ năm 2015 → đã và đang sưu tầm từ mốc năm 2015.',
+'D|It is a long time since I last heard from him.|I haven’t heard from him for a long time.|Đã một thời gian dài từ khi nhận tin từ anh ấy → tôi đã không nhận được tin tức từ anh ấy trong một thời gian dài.'
+].map(s=>{const a=s.split('|');return{c:a[0],o:a[1],a:a[2].split('//'),e:a[3]}});
+
+/* sound */
+let AC;function tone(seq,type,d){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime;seq.forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.0001,t+i*d);g.gain.exponentialRampToValueAtTime(.25,t+i*d+.02);g.gain.exponentialRampToValueAtTime(.0001,t+i*d+d);o.connect(g);g.connect(AC.destination);o.start(t+i*d);o.stop(t+i*d+d+.05)})}catch(e){}}
+const good=()=>tone([523,659,784,1047],'sine',.11),bad=()=>tone([220,165],'sawtooth',.2);
+const nm=s=>s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim().replace(/\blearnt\b/g,'learned').replace(/\btravelled\b/g,'traveled').replace(/\b(\w+)'ve\b/g,'$1 have').replace(/\b(have|has|had|did|do|does|is|are|was|were|would|could|should) not\b/g,"$1n't").replace(/\bcannot\b/g,"can't").replace(/\s+/g,' ');
+
+/* quiz */
+(function(){const el=$('#q');let i=0,s=0;(function show(){
+if(i>=X.length){const r=s/X.length;el.innerHTML=`<div class="done"><div class="sc">${s}/${X.length}</div><p>${r>=.8?'Xuất sắc! 🌷':r>=.5?'Khá tốt, cố thêm nhé!':'Ôn lại 5 dạng rồi thử lại nhé!'}</p><button class="btn pri">Làm lại</button></div>`;el.querySelector('button').onclick=()=>{i=0;s=0;show()};if(r>=.5)good();return}
+const it=X[i],ct=CT[it.c],last=i+1<X.length?'Câu tiếp ➜':'Xem kết quả';
+el.innerHTML=`<div class="prog"><i style="width:${i/X.length*100}%"></i></div><div class="meta"><span>Câu ${i+1}/${X.length}</span><span>Điểm: ${s}</span></div><span class="tag">${ct[0]}</span>${TL[ct[1]]}<div class="qq">Viết lại: <b>${it.o}</b></div><input class="inp" placeholder="Viết lại câu bằng Present Perfect..." autocomplete="off" autocapitalize="off" spellcheck="false"><div class="row"><button class="btn pri" id="ck">Kiểm tra</button><button class="btn" id="sh">Xem đáp án</button></div><div id="ex"></div>`;
+const inp=el.querySelector('input'),ex=el.querySelector('#ex');let fin=false;inp.focus({preventScroll:true});
+const fn=ok=>{if(fin)return;fin=true;inp.disabled=true;inp.classList.add(ok?'ok':'no2');ok?(s++,good()):bad();
+ex.innerHTML=`<div class="exp ${ok?'':'r'}">${ok?'✅ Chính xác!':'💡 Chưa khớp.'} Đáp án: <b>${it.a[0]}</b>${it.a.length>1?'<br>Cách viết khác cũng đúng: '+it.a.slice(1).join(' / '):''}<br><b>Giải thích:</b> ${it.e}</div><button class="btn pri" id="nx">${last}</button>`;ex.querySelector('#nx').onclick=()=>{i++;show()}};
+const chk=()=>{if(!inp.value.trim())return;fn(it.a.some(a=>nm(a)==nm(inp.value)))};
+el.querySelector('#ck').onclick=chk;el.querySelector('#sh').onclick=()=>fn(false);inp.onkeydown=e=>{if(e.key=='Enter')chk()}})()})();
+
+/* scroll fx */
+const secs=[...document.querySelectorAll('.sec')],names=['Mở đầu','Tổng quan','Dạng 1–2','Dạng 3–5','Mẹo ghi nhớ','35 câu bài tập'];
+$('#dots').innerHTML=secs.map((s,i)=>`<button title="${names[i]}" aria-label="${names[i]}" onclick="jump(${i})"></button>`).join('');
+function jump(i){secs[i].scrollIntoView({behavior:'smooth'})}
+function onScroll(){const h=document.documentElement;$('#bar').style.width=scrollY/(h.scrollHeight-innerHeight||1)*100+'%';let c=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.5)c=i});document.querySelectorAll('#dots button').forEach((b,i)=>b.classList.toggle('on',i==c))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.04});document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+[[-40,-30,150,110],[88,-40,120,90],[-50,60,110,140],[92,52,110,120],[40,92,130,90]].forEach((p,k)=>{const d=document.createElement('div');d.className='pe';d.style.cssText=`left:${p[0]}%;top:${p[1]}%;width:${p[2]}px;height:${p[3]}px;animation-delay:${-k*2}s;transform:rotate(${k*35}deg)`;$('#bg').appendChild(d)});
+</script>
+</body>
+</html>
